@@ -6,3 +6,5 @@ dist-local/
 *.tsbuildinfo
 .next/
 .DS_Store
+
+.vercel

@@ -736,7 +736,7 @@
   },
   {
     "id": "react-50",
-    "track": "React",
+    "track": "Redux",
     "title": "Redux and Redux Toolkit",
     "theory": "Redux is an external store with predictable state transitions. Components dispatch actions; reducers compute the next state; selectors read values. Redux Toolkit reduces boilerplate and is the standard way to write Redux.",
     "analogy": "A central records office accepts requests and publishes updated records.",
@@ -751,7 +751,7 @@
   },
   {
     "id": "react-51",
-    "track": "React",
+    "track": "Redux",
     "title": "Redux Thunk and async actions",
     "theory": "Thunk middleware allows dispatching functions that receive dispatch and getState. The function can perform async work and then dispatch plain actions. Redux Toolkit includes thunk middleware by default.",
     "analogy": "An assistant performs the long-running errand, then files the result at the records office.",

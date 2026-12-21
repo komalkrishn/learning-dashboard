@@ -1,0 +1,180 @@
+[
+  {
+    "id": "js-basics",
+    "title": "1. JavaScript foundations",
+    "description": "Start with variable declarations and equality, then hoisting, functions, arrays and objects.",
+    "lessonIds": [
+      "javascript-2",
+      "javascript-26",
+      "javascript-1",
+      "javascript-7",
+      "javascript-21",
+      "javascript-22",
+      "javascript-3",
+      "javascript-4",
+      "javascript-5",
+      "javascript-6",
+      "javascript-12"
+    ]
+  },
+  {
+    "id": "js-practice",
+    "title": "2. JavaScript coding",
+    "description": "Practice arrays, strings and objects before harder function patterns.",
+    "lessonIds": [
+      "lab-84",
+      "lab-85",
+      "lab-86",
+      "lab-87",
+      "lab-88",
+      "lab-89",
+      "lab-90",
+      "lab-91",
+      "lab-95",
+      "lab-92",
+      "lab-93",
+      "lab-94"
+    ]
+  },
+  {
+    "id": "js-functions",
+    "title": "3. Functions and runtime",
+    "description": "Build from higher-order functions to closures and reusable patterns.",
+    "lessonIds": [
+      "javascript-18",
+      "javascript-8",
+      "javascript-14",
+      "javascript-13",
+      "javascript-25",
+      "javascript-15",
+      "javascript-16",
+      "javascript-17",
+      "javascript-23",
+      "javascript-24",
+      "javascript-19",
+      "javascript-20"
+    ]
+  },
+  {
+    "id": "js-async",
+    "title": "4. Asynchronous JavaScript",
+    "description": "Understand promises and the event loop, then solve async problems.",
+    "lessonIds": [
+      "javascript-9",
+      "javascript-10",
+      "javascript-11",
+      "lab-96",
+      "lab-98",
+      "lab-97",
+      "lab-99"
+    ]
+  },
+  {
+    "id": "tooling",
+    "title": "5. Project tools",
+    "description": "Understand packages, TypeScript and requests before building larger apps.",
+    "lessonIds": [
+      "tools-79",
+      "tools-78",
+      "tools-83",
+      "tools-80"
+    ]
+  },
+  {
+    "id": "react-core",
+    "title": "6. React fundamentals",
+    "description": "Learn state and rendering, build small UI, then effects and shared state.",
+    "lessonIds": [
+      "react-27",
+      "react-28",
+      "lab-100",
+      "react-53",
+      "lab-102",
+      "react-30",
+      "react-29",
+      "lab-101",
+      "lab-fetch-users-table",
+      "react-48",
+      "lab-104",
+      "react-31",
+      "lab-103",
+      "react-32",
+      "react-52"
+    ]
+  },
+  {
+    "id": "redux",
+    "title": "7. Redux and server state",
+    "description": "Study Redux after useReducer/context; distinguish client state from request caching.",
+    "lessonIds": [
+      "react-50",
+      "react-51",
+      "tools-81"
+    ]
+  },
+  {
+    "id": "react-advanced",
+    "title": "8. Advanced React",
+    "description": "Optimization, reusable patterns and specialized React 18/19 APIs.",
+    "lessonIds": [
+      "react-33",
+      "react-34",
+      "react-54",
+      "react-49",
+      "react-35",
+      "react-36",
+      "react-37",
+      "react-38",
+      "react-39",
+      "react-41",
+      "react-42",
+      "react-40",
+      "react-43",
+      "react-45",
+      "react-44",
+      "react-46",
+      "react-47"
+    ]
+  },
+  {
+    "id": "next",
+    "title": "9. Next.js",
+    "description": "Routing and component boundaries before rendering and caching choices.",
+    "lessonIds": [
+      "nextjs-55",
+      "nextjs-61",
+      "nextjs-59",
+      "nextjs-56",
+      "nextjs-57",
+      "nextjs-58",
+      "nextjs-60",
+      "nextjs-62",
+      "nextjs-63",
+      "nextjs-64"
+    ]
+  },
+  {
+    "id": "node",
+    "title": "10. Node.js and APIs",
+    "description": "Runtime fundamentals, HTTP, events and streams, then security and testing.",
+    "lessonIds": [
+      "nodejs-65",
+      "nodejs-67",
+      "nodejs-76",
+      "nodejs-66",
+      "nodejs-68",
+      "nodejs-75",
+      "lab-105",
+      "nodejs-69",
+      "nodejs-72",
+      "lab-107",
+      "nodejs-71",
+      "nodejs-70",
+      "lab-106",
+      "nodejs-73",
+      "nodejs-74",
+      "nodejs-77",
+      "tools-82"
+    ]
+  }
+]

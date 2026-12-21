@@ -1,0 +1,5 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist-local",
+  "functions": {"api/genie.mjs": {"maxDuration": 60, "includeFiles": "data/*.json"}}
+}

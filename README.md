@@ -2,6 +2,14 @@
 
 A React + TypeScript dashboard for practicing JavaScript, React, Next.js and Node.js interviews. The dashboard itself uses Vite; a separate real Next.js example app is included.
 
+## New: learning order and AI Genie
+
+The same **108 concepts and exercises** are preserved. They are arranged in 10 suggested stages: JavaScript foundations → JavaScript coding → functions/runtime → async JavaScript → tools → React fundamentals → Redux/server state → advanced React → Next.js → Node.js/APIs. The existing Redux lessons have their own track. Topic IDs are unchanged, so existing local notes, drafts and completion marks are retained.
+
+**Continue learning** opens the first unfinished topic. **Previous/Next** follow the full path across concepts and exercises. You can still open any topic directly. Learning order is a recommendation, not a mandatory gate.
+
+**AI Genie** can answer about the current topic using a separately configured GPT or Claude backend. It also offers account-opening shortcuts for ChatGPT/Claude and a custom ChatDay URL. ChatDay in-dashboard API support needs its API documentation. See **AI-GENIE-SETUP.md** for complete local and hosted setup. API replies may incur charges and do not work on GitHub Pages alone.
+
 ## Start in VS Code on Windows
 
 1. Install Node.js **22.13 or later** (Node 22 LTS is a suitable choice).
@@ -27,7 +35,7 @@ The ZIP excludes node_modules and build output to keep the download small. The f
 - CodeMirror editor with syntax highlighting, line numbers, bracket matching, code/console/answer tabs and expandable solutions.
 - React 19.2 local previews, including counter, searchable paginated table, star rating, shared context cart and debounced search.
 - Rotatable CSS 3D teaching models for closures, event-loop ordering, memory references, arrays, React updates, prototypes, scope and rendering strategies. These are conceptual diagrams, not a debugger that traces arbitrary code.
-- Device-local code drafts, per-topic explanations, theme preference and completion progress in localStorage. Clearing browser data removes them; they do not sync between devices or origins.
+- Device-local code drafts, explanation drafts, theme preference and completion progress. Saved explanations can optionally sync through a configured Supabase project; the other data remains device-local.
 - Responsive navigation and keyboard-accessible controls.
 
 ## Coding questions, dark mode and your own explanations
@@ -38,7 +46,17 @@ The ZIP excludes node_modules and build output to keep the download small. The f
 - The fetch/table exercise defaults to 27 sample users loaded through fetch from a local JSON Blob. Its data-source menu can switch to the public JSONPlaceholder API (internet required). It includes loading, validation, abort cleanup, errors, retry, search, company filter, rows-per-page, empty state and bounded pagination.
 - Use the **Dark mode / Light mode** button at the top right. Your choice is remembered. The initial default follows the system theme when no choice has been saved. Live React previews also follow the chosen theme.
 - Open **My explanation** for any topic or coding exercise, write your own explanation and click **Save explanation**. Each topic has separate notes and a last-saved timestamp. Unsaved draft text is retained separately, so switching topics does not discard it.
-- Notes are stored in this browser on this device, not in the ZIP or a server. Keep the same site origin/port to access existing notes. Clearing site data removes notes; another device/browser does not receive them automatically.
+- Without cloud configuration or while signed out, explanations are stored only in this browser. Clearing site data removes local notes and drafts.
+- With cloud sync configured, sign in under **My explanation** using the same email on each device. On the original laptop, click **Upload local explanations** to copy existing saved notes to your account. Existing cloud notes are not overwritten and unsaved drafts remain on the original device. If a local and cloud copy differ, you can load the local copy into the editor and decide whether to save it. A conflicting cloud edit is rejected; reload before saving again. Code drafts, progress and theme do not sync.
+
+### Configure explanation sync
+
+1. Create a Supabase project, then run `supabase/explanations.sql` once in its SQL Editor. The table enables row-level security so authenticated users can access only their own notes.
+2. In Supabase Authentication URL Configuration, set the site URL to your dashboard URL and allow the dashboard URL (and your local development URL if needed) as redirect URLs. Email sign-in must be enabled. Supabase's default email service has delivery limits and restrictions; see its documentation if links are not received.
+3. Configure `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in `.env.local` for local development and in your Vercel project's build environment for production. Use only the **publishable** (or legacy anon) key, never the secret or service-role key. Redeploy after changing Vercel environment variables.
+4. On each laptop, sign in with the same email and open the email link on that laptop. To migrate old notes, use **Upload local explanations** from the original browser and origin before clearing its data. Drafts are not uploaded.
+
+Cloud sync requires network access. The free Supabase plan can pause inactive projects; check the current plan limits and restore a paused project in the Supabase dashboard. Back up important notes separately.
 
 ## Editor runtimes
 
@@ -125,7 +143,7 @@ Replace YOUR-USERNAME and YOUR-REPOSITORY. Do not commit node_modules, environme
 
 **GitHub Pages:** In the repository, open Settings → Pages → Source → GitHub Actions. The included `.github/workflows/deploy.yml` installs, verifies, builds and deploys pushes to main. You can also run it manually from Actions. The relative Vite base supports repository subpaths.
 
-**Netlify or Vercel:** Import the repository, use `npm run build`, and set output directory to `dist-local`. This dashboard needs no backend or environment variables. Deploy the separate Next.js sample as its own project only if you want its server features hosted.
+**Netlify or Vercel:** Import the repository, use `npm run build`, and set output directory to `dist-local`. The dashboard works without environment variables in device-local mode. Explanation sync requires the Supabase configuration above; AI Genie in-dashboard replies require the separately configured backend described in AI-GENIE-SETUP.md. Deploy the separate Next.js sample as its own project only if you want its server features hosted.
 
 ## Modular structure
 
